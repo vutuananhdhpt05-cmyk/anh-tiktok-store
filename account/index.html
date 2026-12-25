@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#35644a"><title>Tài khoản | Anh TikTok Store</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/admin/admin.css"><link rel="stylesheet" href="/account/account.css">
+  <script type="module" src="/src/account.js"></script>
+  <link rel="preload" href="/assets/fonts/be-vietnam-pro-400-normal.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/src/fonts.css">
+  <link rel="stylesheet" href="/src/typography.css">
+</head>
+<body class="studio-account">
+  <main class="auth-view"><aside class="account-editorial"><a href="/" class="account-wordmark"><b class="account-monogram" aria-hidden="true">at.</b> ANH TIKTOK<span>EVERYDAY WEAR</span></a><div><span>TỦ ĐỒ CÓ GU. TRẢI NGHIỆM CÓ BẠN.</span><h2>Chào bạn.<br><em>Chào chất riêng.</em></h2><p>Những món đồ bạn thích.<br>Một nơi để trở lại.</p></div><a class="account-home-link" href="/">← Khám phá cửa hàng</a></aside>
+    <section class="auth-card" aria-labelledby="account-title">
+      <div class="auth-card-body">
+        <a class="auth-brand" href="/" aria-label="Anh TikTok Store — Trang chủ">ANH TIKTOK<span>STORE</span></a>
+        <header class="auth-heading"><h1 id="account-title">Chào mừng bạn trở lại</h1><p id="account-description">Đăng nhập tài khoản để tiếp tục mua sắm cùng chúng tôi.</p></header>
+        <p id="account-status" class="auth-note" role="status">Đang kiểm tra tài khoản…</p>
+        <div id="account-auth">
+          <nav class="account-tabs" aria-label="Tài khoản khách hàng">
+            <button type="button" id="login-tab" aria-current="page">Đăng nhập</button>
+            <button type="button" id="register-tab">Đăng ký</button>
+          </nav>
+          <form id="customer-form">
+            <fieldset id="account-fields" disabled>
+              <label class="field" id="customer-name-field" hidden>Họ và tên<input name="name" autocomplete="name" minlength="2" maxlength="80" placeholder="Nhập họ và tên" disabled></label>
+              <label class="field">Email<input type="email" name="email" autocomplete="username" required maxlength="180" placeholder="Nhập email của bạn" autocapitalize="none" spellcheck="false"></label>
+              <label class="field" for="customer-password">Mật khẩu</label>
+              <div class="password-input"><input type="password" id="customer-password" name="password" autocomplete="current-password" required maxlength="128" placeholder="Nhập mật khẩu"><button type="button" id="customer-toggle" aria-label="Hiện mật khẩu" aria-controls="customer-password" aria-pressed="false">Hiện</button></div>
+              <label class="field" id="customer-confirm-field" hidden>Nhập lại mật khẩu<input type="password" name="confirm" autocomplete="new-password" maxlength="128" placeholder="Nhập lại mật khẩu" disabled></label>
+              <p id="password-hint" class="auth-note" hidden>Sử dụng mật khẩu từ 10 ký tự.</p>
+              <p id="customer-error" class="error" role="alert"></p>
+              <button type="submit" id="customer-submit" class="button primary full">Đăng nhập</button>
+            </fieldset>
+          </form>
+          <button type="button" id="forgot-password" class="forgot-link">Quên mật khẩu?</button><p class="account-switch"><span id="account-switch-label">Bạn chưa có tài khoản?</span> <button type="button" id="account-switch">Đăng ký ngay</button></p>
+        </div>
+        <div id="account-recovery" hidden></div><div id="customer-profile" hidden>
+          <div class="customer-summary"><span class="customer-avatar" id="customer-avatar" aria-hidden="true"></span><strong id="customer-name"></strong><span id="customer-email"></span></div>
+          <a class="button primary full" href="/#products">Tiếp tục mua sắm</a>
+          <a class="button outline full" href="/#orders" style="margin-top:12px">Đơn hàng của tôi</a><button class="button outline full" id="customer-logout" type="button">Đăng xuất</button>
+          <div id="account-tools"></div><p id="logout-error" class="error" role="alert"></p>
+        </div>
+        <a class="back-store" href="/shop">Quay lại và tiếp tục mua hàng</a>
+      </div>
+      <footer class="auth-footer">ANH TIKTOK STORE <span>Everyday. Your way.</span></footer>
+    </section>
+  </main>
+  <noscript>Vui lòng bật JavaScript để đăng nhập hoặc tạo tài khoản.</noscript>
+</body>
+</html>

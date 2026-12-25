@@ -1,0 +1,51 @@
+.account-tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #e6e6e6;margin-bottom:24px;gap:12px}
+.account-tabs button{padding:13px 8px;background:transparent;border:0;border-bottom:2px solid transparent;color:#777;font-size:14px;font-weight:600}
+.account-tabs button[aria-current=page]{color:#151e63;border-color:#151e63}
+#account-fields{display:grid;gap:16px}
+.account-switch{text-align:center;font-size:13px;line-height:1.8;color:#737373;margin-top:24px}
+.account-switch button{background:transparent;border:0;padding:4px;color:#236eac;font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#password-hint{margin:0;text-align:left;font-size:12px}
+#account-status{margin:0 0 18px}
+.customer-summary{display:flex;flex-direction:column;align-items:center;gap:12px;margin:25px 0 30px}
+.customer-avatar{width:58px;height:58px;display:grid;place-items:center;background:#ecf3fc;color:#151e63;font-size:24px;border-radius:50%;font-weight:600}
+.customer-summary strong{font-size:18px;text-align:center;overflow-wrap:anywhere;max-width:100%}
+#customer-email{font-size:14px;color:#777;overflow-wrap:anywhere;max-width:100%}
+#customer-logout{margin-top:12px;height:49px}
+#logout-error{margin-top:14px}
+.forgot-link{display:block;margin:15px 0 0 auto;border:0;background:none;color:#236eac;text-decoration:underline;font-size:13px}.account-section{border-top:1px solid #eee;padding-top:24px;margin-top:26px;display:grid;gap:16px}.account-section h2{font-size:18px}.account-section h3{font-size:15px}.account-section form{display:grid;gap:15px}.account-section textarea{font-size:16px;min-height:90px}.saved-addresses{display:grid;gap:12px}.saved-addresses article{padding:14px;border:1px solid #ddd;border-radius:9px;font-size:13px;line-height:1.8;overflow-wrap:anywhere}.saved-addresses button{border:0;background:#eef3fb;color:#236eac;padding:6px 12px;margin:8px 8px 0 0;border-radius:5px}.address-default{display:flex;align-items:center;gap:8px;font-size:13px}.auth-card .address-default input{width:18px;height:18px}#profile-result{padding-top:15px}#account-recovery form{display:grid;gap:16px}
+
+/* Everyday Studio customer identity. */
+.studio-account{background:#f5f2eb;color:#25251f}
+.studio-account .auth-view{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;min-height:100dvh;padding:0;gap:0;max-width:1600px;margin:auto}
+.account-editorial{display:flex;flex-direction:column;justify-content:space-between;padding:48px 10%;position:sticky;top:0;height:100dvh;min-height:600px;background:#35644a;color:#f5f2eb;overflow:hidden}
+.account-editorial:after{content:'at';position:absolute;font-family:Arial,sans-serif;right:-65px;bottom:55px;font-size:330px;line-height:1;color:#ffffff0d;pointer-events:none}
+.account-wordmark{font-size:24px;font-weight:700;letter-spacing:-1px;color:inherit;text-decoration:none}.account-wordmark span{display:block;font-size:9px;letter-spacing:2.5px;font-weight:400;margin:8px 0 0 30px}
+.account-editorial>div>span{font-size:9px;letter-spacing:1.5px;line-height:1.8;color:#d4e3c9}.account-editorial h2{font-size:clamp(40px,4.6vw,70px);line-height:1.2;font-weight:500;letter-spacing:-2px;margin:24px 0}.account-editorial h2 em{font-family:'Be Vietnam Pro',Arial,sans-serif;font-weight:400}.account-editorial p{font-size:13px;color:#d4e3c9;line-height:1.9}.account-home-link{font-size:12px;color:inherit;text-decoration:none;position:relative;z-index:1}
+.studio-account .auth-card{align-self:center;width:100%;max-width:580px;margin:40px auto;border-radius:0;box-shadow:none;border:0;background:transparent;overflow:visible}
+.studio-account .auth-card-body{padding:35px 55px}.studio-account .auth-brand{font-size:16px;color:#35644a;letter-spacing:1px;text-align:left;justify-content:start;margin:0 0 35px}.studio-account .auth-brand span{font-size:10px;letter-spacing:2px}
+.studio-account .auth-heading{text-align:left}.studio-account .auth-heading h1{font-size:30px;line-height:1.4;letter-spacing:-1px;font-weight:600}.studio-account .auth-heading p{font-size:12px;line-height:1.8;color:#6e6c62}
+.studio-account .account-tabs{gap:24px;border-color:#d9d5ca;margin-top:30px}.studio-account .account-tabs button{font-size:12px}.studio-account .account-tabs button[aria-current=page]{color:#35644a;border-color:#35644a}
+.studio-account .field{font-size:12px}.studio-account input,.studio-account textarea,.studio-account select{background:#faf8f3;border-color:#d9d5ca;border-radius:2px}.studio-account .password-input{border-radius:2px;background:#faf8f3;border-color:#d9d5ca}.studio-account .button{border-radius:2px;font-size:12px;min-height:48px}.studio-account .button.primary{background:#35644a;border-color:#35644a;color:white}.studio-account .button.outline{border-color:#d9d5ca;color:#25251f}.studio-account .account-switch button,.studio-account .forgot-link{color:#35644a}.studio-account .customer-avatar{background:#dce8d3;color:#35644a}.studio-account .auth-footer{background:transparent;border-top:1px solid #d9d5ca;color:#6e6c62;margin:0 55px;padding:22px 0;font-size:9px}.studio-account .back-store{font-size:11px}.studio-account :focus-visible{outline-color:#35644a}
+@media(max-width:800px){.studio-account .auth-view{grid-template-columns:1fr}.account-editorial{position:relative;height:auto;min-height:0;padding:30px 26px}.account-editorial>div{padding:35px 0 10px}.account-editorial h2{font-size:39px;margin:15px 0}.account-editorial h2 br{display:none}.account-editorial p,.account-home-link{display:none}.account-editorial:after{font-size:230px;bottom:-80px;right:-40px}.account-wordmark{font-size:20px}.account-editorial>div>span{font-size:8px}.studio-account .auth-card{margin:15px auto 30px;max-width:560px}.studio-account .auth-card-body{padding:25px}.studio-account .auth-brand{display:none}.studio-account .auth-heading h1{font-size:26px}.studio-account .auth-footer{margin:0 25px}.studio-account .account-tabs{margin-top:25px}}
+
+/* Soft botanical green account surfaces. */
+.studio-account{--blue:#35644a;--border:#dce5d5}
+.studio-account .button.primary:hover{background:#294f3a;border-color:#294f3a}
+.studio-account{background:#faf7f2;color:#393a34}
+.account-editorial{background:#e3eedc;color:#354d39;border-radius:0 44px 44px 0}
+.account-editorial:after{color:#35644a10}
+.account-editorial>div>span,.account-editorial p{color:#536d54}
+.account-editorial h2{font-weight:400;letter-spacing:-1.2px}
+.account-editorial h2 em{color:#35644a}
+.account-wordmark{font-weight:500;color:#35644a}
+.studio-account .auth-card{background:#fffdf9;border-radius:28px;box-shadow:0 12px 50px #35523a0a;width:calc(100% - 48px);max-width:540px}
+.studio-account .auth-card-body{padding:40px}.studio-account .auth-heading h1{font-weight:500;letter-spacing:-.6px}
+.studio-account input,.studio-account textarea,.studio-account select,.studio-account .password-input{border-radius:12px;border-color:#dce5d5;background:#faf7f2}
+.studio-account .password-input input{background:transparent}
+.studio-account .button{border-radius:999px;font-weight:500}.studio-account .button.primary{background:#35644a;border-color:#35644a}.studio-account .button.outline{border-color:#d1dec8}
+.studio-account .account-tabs button[aria-current=page],.studio-account .account-switch button,.studio-account .forgot-link,.studio-account .auth-brand{color:#35644a}
+.studio-account .account-tabs button[aria-current=page]{border-color:#35644a}
+.studio-account .auth-footer{margin:0 40px;border-color:#dde6d6}.studio-account .customer-summary{border-radius:18px;background:#edf3e6}.studio-account .customer-avatar{background:#d8e6ce;color:#35644a}
+@media(max-width:800px){.account-editorial{border-radius:0 0 28px 28px}.studio-account .auth-card{margin:22px auto 30px;width:calc(100% - 32px);border-radius:22px}.studio-account .auth-card-body{padding:27px 24px}.studio-account .auth-footer{margin:0 24px}.account-editorial h2{font-size:36px}}
+
+.account-monogram{font-family:Arial,sans-serif;font-weight:900;font-size:1.6em;letter-spacing:-.15em;display:inline-block;transform:skew(-8deg);margin-right:12px}.account-editorial:after{font-weight:900;letter-spacing:-.15em}

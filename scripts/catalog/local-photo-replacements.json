@@ -1,0 +1,791 @@
+{
+  "products": [
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "tee-boxy",
+        "name": "Áo Thun Nam Passion Form Boxy",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "ao",
+        "audience": "men",
+        "price": 329000,
+        "originalPrice": 0,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "colors": [
+          "white"
+        ],
+        "stock": {
+          "white": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 0
+          }
+        },
+        "image": "assets/catalog/real-photos/318ff5a17fa84dc479beeb0e.jpg",
+        "hoverImage": "assets/catalog/real-photos/318ff5a17fa84dc479beeb0e.jpg",
+        "imageVariants": {
+          "white": {
+            "front": "assets/catalog/real-photos/318ff5a17fa84dc479beeb0e.jpg",
+            "back": "assets/catalog/real-photos/318ff5a17fa84dc479beeb0e.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": false,
+        "photo": true,
+        "type": "tee",
+        "badge": "NEW",
+        "createdAt": 119,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/ao-thun-nam-passion-form-boxy",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "white": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-passion-form-boxy_9118_b5ae427594ad4f09b727eb53340758f3.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "tee-essential",
+        "name": "Áo Thun Nam Homefield Form Regular",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "ao",
+        "audience": "men",
+        "price": 379000,
+        "originalPrice": 0,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "colors": [
+          "white"
+        ],
+        "stock": {
+          "white": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          }
+        },
+        "image": "assets/catalog/real-photos/a051315def9f4b0d0cf8b4dd.jpg",
+        "hoverImage": "assets/catalog/real-photos/a051315def9f4b0d0cf8b4dd.jpg",
+        "imageVariants": {
+          "white": {
+            "front": "assets/catalog/real-photos/a051315def9f4b0d0cf8b4dd.jpg",
+            "back": "assets/catalog/real-photos/a051315def9f4b0d0cf8b4dd.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": false,
+        "photo": true,
+        "type": "tee",
+        "badge": "NEW",
+        "createdAt": 120,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/ao-thun-nam-homefield-form-regular",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "white": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-homefield-form-regular32_6e780ac5a22d4b77bfb96629ba416927.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "short-active",
+        "name": "Quần Short Nam Terrain Form Loose",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "quan",
+        "audience": "men",
+        "price": 449000,
+        "originalPrice": 0,
+        "sizes": [
+          "29",
+          "30",
+          "31",
+          "32",
+          "34",
+          "36"
+        ],
+        "colors": [
+          "gray"
+        ],
+        "stock": {
+          "gray": {
+            "29": 8,
+            "30": 8,
+            "31": 8,
+            "32": 8,
+            "34": 8,
+            "36": 8
+          }
+        },
+        "image": "assets/catalog/real-photos/51debc61a29e0d3d59faddd5.jpg",
+        "hoverImage": "assets/catalog/real-photos/51debc61a29e0d3d59faddd5.jpg",
+        "imageVariants": {
+          "gray": {
+            "front": "assets/catalog/real-photos/51debc61a29e0d3d59faddd5.jpg",
+            "back": "assets/catalog/real-photos/51debc61a29e0d3d59faddd5.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": true,
+        "photo": true,
+        "type": "short",
+        "badge": "NEW",
+        "createdAt": 118,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/quan-short-nam-terrain-form-loose",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "gray": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-terrain-form-loose__2__bf7ed3e2addc440e9566f48793bf2d0b.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "pants-cargo",
+        "name": "Quần Jogger Cargo Nam Military Form Straight",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "quan",
+        "audience": "men",
+        "price": 449000,
+        "originalPrice": 0,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "colors": [
+          "beige",
+          "gray"
+        ],
+        "stock": {
+          "beige": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "gray": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          }
+        },
+        "image": "assets/catalog/real-photos/bdc06a4205935ce02df3645b.jpg",
+        "hoverImage": "assets/catalog/real-photos/bdc06a4205935ce02df3645b.jpg",
+        "imageVariants": {
+          "beige": {
+            "front": "assets/catalog/real-photos/bdc06a4205935ce02df3645b.jpg",
+            "back": "assets/catalog/real-photos/bdc06a4205935ce02df3645b.jpg"
+          },
+          "gray": {
+            "front": "assets/catalog/real-photos/f75a2b26bd491cc565229701.jpg",
+            "back": "assets/catalog/real-photos/f75a2b26bd491cc565229701.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": false,
+        "photo": true,
+        "type": "cargo",
+        "badge": "NEW",
+        "createdAt": 116,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/quan-jogger-cargo-nam-military-form-straight",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "beige": "https://cdn.hstatic.net/products/1000360022/quan-jogger-cargo-nam-military-form-straight-2_27620ed136a14806863825d22bfd894b.jpg",
+        "gray": "https://cdn.hstatic.net/products/1000360022/quan-jogger-cargo-nam-military-form-straight_08155e7a0e444e28895f5efa11d88f85.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "polo-signature",
+        "name": "Áo Polo Nam Aster Form Regular",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "ao",
+        "audience": "men",
+        "price": 379000,
+        "originalPrice": 0,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "colors": [
+          "red",
+          "white",
+          "black",
+          "navy"
+        ],
+        "stock": {
+          "red": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "white": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "black": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "navy": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          }
+        },
+        "image": "assets/catalog/real-photos/3d8c2aee4c32972255d0672a.jpg",
+        "hoverImage": "assets/catalog/real-photos/3d8c2aee4c32972255d0672a.jpg",
+        "imageVariants": {
+          "red": {
+            "front": "assets/catalog/real-photos/3d8c2aee4c32972255d0672a.jpg",
+            "back": "assets/catalog/real-photos/3d8c2aee4c32972255d0672a.jpg"
+          },
+          "white": {
+            "front": "assets/catalog/real-photos/dff4cd47944cb333b6bf7eee.jpg",
+            "back": "assets/catalog/real-photos/dff4cd47944cb333b6bf7eee.jpg"
+          },
+          "black": {
+            "front": "assets/catalog/real-photos/36ab62e50e667985deff68b7.jpg",
+            "back": "assets/catalog/real-photos/36ab62e50e667985deff68b7.jpg"
+          },
+          "navy": {
+            "front": "assets/catalog/real-photos/00d13056a303adb2f265c288.jpg",
+            "back": "assets/catalog/real-photos/00d13056a303adb2f265c288.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": false,
+        "photo": true,
+        "type": "polo",
+        "badge": "NEW",
+        "createdAt": 117,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/ao-polo-nam-aster-form-regular",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "red": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-aster-form-regular10_af5d1ffb45c64466a55d1072b6d8cbec.jpg",
+        "white": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-aster-form-regular22_5b40d686e582475db76220b2b7bed113.jpg",
+        "black": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-aster-form-regular15_ae9caf8023f74719814b3a3e716cea50.jpg",
+        "navy": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-aster-form-regular25_b79030578e54465581febf77fb4fe240.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "tank-motion",
+        "name": "Áo Tanktop Nam Blackcourt Form Relaxed",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "ao",
+        "audience": "men",
+        "price": 149000,
+        "originalPrice": 0,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "colors": [
+          "black",
+          "white"
+        ],
+        "stock": {
+          "black": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "white": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          }
+        },
+        "image": "assets/catalog/real-photos/c4fe11e725e9eaea44ee1401.jpg",
+        "hoverImage": "assets/catalog/real-photos/c4fe11e725e9eaea44ee1401.jpg",
+        "imageVariants": {
+          "black": {
+            "front": "assets/catalog/real-photos/c4fe11e725e9eaea44ee1401.jpg",
+            "back": "assets/catalog/real-photos/c4fe11e725e9eaea44ee1401.jpg"
+          },
+          "white": {
+            "front": "assets/catalog/real-photos/63c27de68782439c92dd504f.jpg",
+            "back": "assets/catalog/real-photos/63c27de68782439c92dd504f.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": true,
+        "photo": true,
+        "type": "tank",
+        "badge": "NEW",
+        "createdAt": 114,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/ao-tanktop-nam-blackcourt-form-relaxed",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "black": "https://cdn.hstatic.net/products/1000360022/ao-tanktop-nam-blackcourt-form-relaxed35_83cd497dff0d4682a9b33cf330fb49e1.jpg",
+        "white": "https://cdn.hstatic.net/products/1000360022/ao-tanktop-nam-blackcourt-form-relaxed37_3e82039b78ad4ec79b7f1a08ee678a9a.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "cap-essential",
+        "name": "Nón Lưỡi Trai Nam Foundry",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "phukien",
+        "audience": "men",
+        "price": 279000,
+        "originalPrice": 0,
+        "sizes": [
+          "Freesize"
+        ],
+        "colors": [
+          "gray"
+        ],
+        "stock": {
+          "gray": {
+            "Freesize": 8
+          }
+        },
+        "image": "assets/catalog/real-photos/df872e9ece5b8735b394e0a7.jpg",
+        "hoverImage": "assets/catalog/real-photos/df872e9ece5b8735b394e0a7.jpg",
+        "imageVariants": {
+          "gray": {
+            "front": "assets/catalog/real-photos/df872e9ece5b8735b394e0a7.jpg",
+            "back": "assets/catalog/real-photos/df872e9ece5b8735b394e0a7.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": false,
+        "photo": true,
+        "type": "cap",
+        "badge": "NEW",
+        "createdAt": 112,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/non-luoi-trai-nam-foundry",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "gray": "https://cdn.hstatic.net/products/1000360022/non-luoi-trai-nam-foundry__5__fa7775d1903143249657ff35ae66936e.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "bag-tote",
+        "name": "Túi Đeo Chéo Nam Da One Unit",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "phukien",
+        "audience": "men",
+        "price": 549000,
+        "originalPrice": 0,
+        "sizes": [
+          "Freesize"
+        ],
+        "colors": [
+          "black"
+        ],
+        "stock": {
+          "black": {
+            "Freesize": 15
+          }
+        },
+        "image": "assets/catalog/real-photos/5473ba6b124d30a8a5b864dd.jpg",
+        "hoverImage": "assets/catalog/real-photos/5473ba6b124d30a8a5b864dd.jpg",
+        "imageVariants": {
+          "black": {
+            "front": "assets/catalog/real-photos/5473ba6b124d30a8a5b864dd.jpg",
+            "back": "assets/catalog/real-photos/5473ba6b124d30a8a5b864dd.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": false,
+        "photo": true,
+        "type": "bag",
+        "badge": "NEW",
+        "createdAt": 111,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/tui-deo-cheo-nam-da-one-unit",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "black": "https://cdn.hstatic.net/products/1000360022/thi_t_k__ch_a_c__t_n__3__8a04e0fc87a94a65b8c1a65e407cfa54.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "pants-jogger",
+        "name": "Quần Jogger Nam Calm Form Regular",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "quan",
+        "audience": "men",
+        "price": 379000,
+        "originalPrice": 0,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "colors": [
+          "beige",
+          "green",
+          "navy"
+        ],
+        "stock": {
+          "beige": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "green": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "navy": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          }
+        },
+        "image": "assets/catalog/real-photos/3076e9c572a09ac9b8d80541.jpg",
+        "hoverImage": "assets/catalog/real-photos/3076e9c572a09ac9b8d80541.jpg",
+        "imageVariants": {
+          "beige": {
+            "front": "assets/catalog/real-photos/3076e9c572a09ac9b8d80541.jpg",
+            "back": "assets/catalog/real-photos/3076e9c572a09ac9b8d80541.jpg"
+          },
+          "green": {
+            "front": "assets/catalog/real-photos/65083327425e63fed3e58543.jpg",
+            "back": "assets/catalog/real-photos/65083327425e63fed3e58543.jpg"
+          },
+          "navy": {
+            "front": "assets/catalog/real-photos/0cc5c135a7b415fa136eb2c0.jpg",
+            "back": "assets/catalog/real-photos/0cc5c135a7b415fa136eb2c0.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": true,
+        "photo": true,
+        "type": "jogger",
+        "badge": "NEW",
+        "createdAt": 113,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/quan-jogger-nam-calm-form-regular",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "beige": "https://cdn.hstatic.net/products/1000360022/quan-jogger-nam-calm-form-regular91_8e4e96142e7b4a67ab3c44f2692ffdbd.jpg",
+        "green": "https://cdn.hstatic.net/products/1000360022/quan-jogger-nam-calm-form-regular25_4e17ff5f9d374b14ab620b7f18a0b6b5.jpg",
+        "navy": "https://cdn.hstatic.net/products/1000360022/quan-jogger-nam-calm-form-regular92_a6b1100c45054e73b1e2cddf41b16400.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "socks-crew",
+        "name": "Combo 3 Vớ Crew Nam Understate",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "phukien",
+        "audience": "men",
+        "price": 99000,
+        "originalPrice": 0,
+        "sizes": [
+          "Freesize"
+        ],
+        "colors": [
+          "white",
+          "black"
+        ],
+        "stock": {
+          "white": {
+            "Freesize": 15
+          },
+          "black": {
+            "Freesize": 15
+          }
+        },
+        "image": "assets/catalog/real-photos/9ca7658b688f8288335f395c.jpg",
+        "hoverImage": "assets/catalog/real-photos/9ca7658b688f8288335f395c.jpg",
+        "imageVariants": {
+          "white": {
+            "front": "assets/catalog/real-photos/9ca7658b688f8288335f395c.jpg",
+            "back": "assets/catalog/real-photos/9ca7658b688f8288335f395c.jpg"
+          },
+          "black": {
+            "front": "assets/catalog/real-photos/729a5e0e715d64efadda2bac.jpg",
+            "back": "assets/catalog/real-photos/729a5e0e715d64efadda2bac.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": false,
+        "photo": true,
+        "type": "socks",
+        "badge": "NEW",
+        "createdAt": 110,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/combo-3-vo-crew-nam-understate",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "white": "https://cdn.hstatic.net/products/1000360022/vo-crew-nam-understate66_d427b28c6328457aab4aad9f1b052225.jpg",
+        "black": "https://cdn.hstatic.net/products/1000360022/vo-crew-nam-understate65_b884e18f4359415eb491fad02e766941.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "jacket-wind",
+        "name": "Áo Khoác Gió Nam Daily Essentials Form Regular",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ ICONDENIM. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "ao",
+        "audience": "men",
+        "price": 549000,
+        "originalPrice": 0,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "colors": [
+          "gray",
+          "black"
+        ],
+        "stock": {
+          "gray": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "black": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          }
+        },
+        "image": "assets/catalog/real-photos/6a9058db774e7ea87503fafa.jpg",
+        "hoverImage": "assets/catalog/real-photos/6a9058db774e7ea87503fafa.jpg",
+        "imageVariants": {
+          "gray": {
+            "front": "assets/catalog/real-photos/6a9058db774e7ea87503fafa.jpg",
+            "back": "assets/catalog/real-photos/6a9058db774e7ea87503fafa.jpg"
+          },
+          "black": {
+            "front": "assets/catalog/real-photos/5bb292e039668c59bebb424c.jpg",
+            "back": "assets/catalog/real-photos/5bb292e039668c59bebb424c.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": false,
+        "photo": true,
+        "type": "jacket",
+        "badge": "NEW",
+        "createdAt": 109,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM",
+          "url": "https://icondenim.com/products/ao-khoac-gio-nam-daily-essentials-form-regular",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "gray": "https://cdn.hstatic.net/products/1000360022/ao-khoac-gio-nam-daily-essentials-form-regular__5__d62ab0303bb5481c85f55e043263215e.jpg",
+        "black": "https://cdn.hstatic.net/products/1000360022/ao-khoac-gio-nam-daily-essentials-form-regular__4__3feaddd93de94006b7e1e9cbd9a26d0c.jpg"
+      }
+    },
+    {
+      "expectedVersion": 1,
+      "product": {
+        "id": "hoodie-weekend",
+        "name": "Áo Hoodie Nam ICONDENIM Stronger Life Form Regular",
+        "description": "Mẫu tham khảo có ảnh chụp thật từ 160STORE. Tên, màu và size được đối chiếu theo sản phẩm gốc. Giá và tồn kho hiện dùng để chạy thử; xem nguồn sản phẩm để kiểm tra chất liệu, số đo và hướng dẫn bảo quản.",
+        "category": "ao",
+        "audience": "men",
+        "price": 149000,
+        "originalPrice": 0,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "colors": [
+          "white",
+          "black",
+          "gray"
+        ],
+        "stock": {
+          "white": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "black": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          },
+          "gray": {
+            "S": 8,
+            "M": 8,
+            "L": 8,
+            "XL": 8
+          }
+        },
+        "image": "assets/catalog/real-photos/c80a4d18eee14d63ce9b002b.jpg",
+        "hoverImage": "assets/catalog/real-photos/c80a4d18eee14d63ce9b002b.jpg",
+        "imageVariants": {
+          "white": {
+            "front": "assets/catalog/real-photos/c80a4d18eee14d63ce9b002b.jpg",
+            "back": "assets/catalog/real-photos/c80a4d18eee14d63ce9b002b.jpg"
+          },
+          "black": {
+            "front": "assets/catalog/real-photos/42e621c34e93f4847f8f1ee3.jpg",
+            "back": "assets/catalog/real-photos/42e621c34e93f4847f8f1ee3.jpg"
+          },
+          "gray": {
+            "front": "assets/catalog/real-photos/eb39992b1d0f0bb8ec9d758d.jpg",
+            "back": "assets/catalog/real-photos/eb39992b1d0f0bb8ec9d758d.jpg"
+          }
+        },
+        "active": true,
+        "isNew": true,
+        "bestSeller": false,
+        "sport": false,
+        "photo": true,
+        "type": "hoodie",
+        "badge": "NEW",
+        "createdAt": 115,
+        "rating": "0",
+        "reviews": 0,
+        "source": {
+          "brand": "ICONDENIM / 160STORE",
+          "url": "https://160store.com/products/ao-hoodie-icondenim-life",
+          "retrievedAt": "2026-12-23",
+          "demo": true
+        }
+      },
+      "sourceImages": {
+        "white": "https://product.hstatic.net/1000253775/product/160_ao_hoodie_036-7_a681f44070474111bb23f3128f6575b9.jpg",
+        "black": "https://product.hstatic.net/1000253775/product/160_ao_hoodie_036-1_d1df088735e14217a8e88780f3ff43ed.jpg",
+        "gray": "https://product.hstatic.net/1000253775/product/160_ao_hoodie_036-3_67dc88860b14406698cd9b51eb0dfe62.jpg"
+      }
+    }
+  ]
+}

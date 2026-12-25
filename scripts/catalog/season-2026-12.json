@@ -1,0 +1,1436 @@
+{
+  "retrievedAt": "2026-12-23",
+  "products": [
+    {
+      "id": "new26-ao-khoac-nam-waypoint-form-regular",
+      "name": "Áo Khoác Nam Waypoint Form Regular",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 729000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "indigo"
+      ],
+      "stock": {
+        "indigo": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-khoac-nam-waypoint-form-regular__4__c87e6b30e12b412b95124de9c51ce43b.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-khoac-nam-waypoint-form-regular__4__c87e6b30e12b412b95124de9c51ce43b.jpg",
+      "imageVariants": {
+        "indigo": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-khoac-nam-waypoint-form-regular__4__c87e6b30e12b412b95124de9c51ce43b.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-khoac-nam-waypoint-form-regular__4__c87e6b30e12b412b95124de9c51ce43b.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800000,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-khoac-nam-waypoint-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-polo-nam-riviera-form-regular",
+      "name": "Áo Polo Nam Riviera Form Regular",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 379000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "beige"
+      ],
+      "stock": {
+        "beige": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-riviera-form-regular__4__64d3b1fef272477091713561769741e8.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-riviera-form-regular__4__64d3b1fef272477091713561769741e8.jpg",
+      "imageVariants": {
+        "beige": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-riviera-form-regular__4__64d3b1fef272477091713561769741e8.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-riviera-form-regular__4__64d3b1fef272477091713561769741e8.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800001,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-polo-nam-riviera-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-sweatshirt-nam-athcore-form-loose",
+      "name": "Áo Sweatshirt Nam Athcore Form Loose",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 479000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "navy"
+      ],
+      "stock": {
+        "navy": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-sweatshirt-nam-athcore-form-loose__3__46194a400644409783963b6db47baf28.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-sweatshirt-nam-athcore-form-loose__3__46194a400644409783963b6db47baf28.jpg",
+      "imageVariants": {
+        "navy": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-sweatshirt-nam-athcore-form-loose__3__46194a400644409783963b6db47baf28.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-sweatshirt-nam-athcore-form-loose__3__46194a400644409783963b6db47baf28.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800002,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-sweatshirt-nam-athcore-form-loose",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-thun-nam-blossom-form-regular",
+      "name": "Áo Thun Nam Blossom Form Regular",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 299000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "navy",
+        "red"
+      ],
+      "stock": {
+        "navy": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "red": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-blossom-form-regular__8__2ee601a15b0e49d490e450a94ab14e85.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-blossom-form-regular__8__2ee601a15b0e49d490e450a94ab14e85.jpg",
+      "imageVariants": {
+        "navy": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-blossom-form-regular__8__2ee601a15b0e49d490e450a94ab14e85.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-blossom-form-regular__8__2ee601a15b0e49d490e450a94ab14e85.jpg"
+        },
+        "red": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-blossom-form-regular__9__0ff0c6ddb9874d669d07f022327a5f64.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-blossom-form-regular__9__0ff0c6ddb9874d669d07f022327a5f64.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800003,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-thun-nam-blossom-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-quan-jeans-nam-resolute-form-loose",
+      "name": "Quần Jeans Nam Resolute Form Loose",
+      "description": "Dễ phối cùng áo thun, polo hoặc áo khoác để hoàn thiện bộ đồ hàng ngày. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "quan",
+      "audience": "men",
+      "price": 599000,
+      "originalPrice": 0,
+      "sizes": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "indigo"
+      ],
+      "stock": {
+        "indigo": {
+          "29": 8,
+          "30": 8,
+          "31": 8,
+          "32": 8,
+          "34": 8,
+          "36": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-resolute-form-loose__2__726fb9770c6240bd8d2d6c3c4648f55b.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-resolute-form-loose__2__726fb9770c6240bd8d2d6c3c4648f55b.jpg",
+      "imageVariants": {
+        "indigo": {
+          "front": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-resolute-form-loose__2__726fb9770c6240bd8d2d6c3c4648f55b.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-resolute-form-loose__2__726fb9770c6240bd8d2d6c3c4648f55b.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800004,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/quan-jeans-nam-resolute-form-loose",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-quan-jeans-nam-marlowe-form-straight",
+      "name": "Quần Jeans Nam Marlowe Form Straight",
+      "description": "Dễ phối cùng áo thun, polo hoặc áo khoác để hoàn thiện bộ đồ hàng ngày. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "quan",
+      "audience": "men",
+      "price": 599000,
+      "originalPrice": 0,
+      "sizes": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "gray"
+      ],
+      "stock": {
+        "gray": {
+          "29": 8,
+          "30": 8,
+          "31": 8,
+          "32": 8,
+          "34": 8,
+          "36": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-marlowe-form-straight__1__67fc778f0b3f4e5da2f0d750fa217a79.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-marlowe-form-straight__1__67fc778f0b3f4e5da2f0d750fa217a79.jpg",
+      "imageVariants": {
+        "gray": {
+          "front": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-marlowe-form-straight__1__67fc778f0b3f4e5da2f0d750fa217a79.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-marlowe-form-straight__1__67fc778f0b3f4e5da2f0d750fa217a79.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800005,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/quan-jeans-nam-marlowe-form-straight",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-polo-nam-facet-form-regular",
+      "name": "Áo Polo Nam Facet Form Regular",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 399000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "navy"
+      ],
+      "stock": {
+        "navy": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-facet-form-regular__4__959ea594db87447f800051565e18f40f.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-facet-form-regular__4__959ea594db87447f800051565e18f40f.jpg",
+      "imageVariants": {
+        "navy": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-facet-form-regular__4__959ea594db87447f800051565e18f40f.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-facet-form-regular__4__959ea594db87447f800051565e18f40f.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800006,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-polo-nam-facet-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-polo-nam-merit-form-regular",
+      "name": "Áo Polo Nam Merit Form Regular",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 379000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "white"
+      ],
+      "stock": {
+        "white": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-merit-form-regular__4__929013b9c73144c68b16c22440081117.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-merit-form-regular__4__929013b9c73144c68b16c22440081117.jpg",
+      "imageVariants": {
+        "white": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-merit-form-regular__4__929013b9c73144c68b16c22440081117.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-polo-nam-merit-form-regular__4__929013b9c73144c68b16c22440081117.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800007,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-polo-nam-merit-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-thun-nam-dai-tay-bastion-form-regular",
+      "name": "Áo Thun Nam Dài Tay Bastion Form Regular",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 379000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "white",
+        "gray"
+      ],
+      "stock": {
+        "white": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "gray": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-dai-tay-bastion-form-regular__5__006f9e0e687e4c96be2ac5c84256a631.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-dai-tay-bastion-form-regular__5__006f9e0e687e4c96be2ac5c84256a631.jpg",
+      "imageVariants": {
+        "white": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-dai-tay-bastion-form-regular__5__006f9e0e687e4c96be2ac5c84256a631.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-dai-tay-bastion-form-regular__5__006f9e0e687e4c96be2ac5c84256a631.jpg"
+        },
+        "gray": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-dai-tay-bastion-form-regular__4__06644f9d10a34b52913610f68cbe0662.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-thun-nam-dai-tay-bastion-form-regular__4__06644f9d10a34b52913610f68cbe0662.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800008,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-thun-nam-dai-tay-bastion-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-len-nam-crestlin-form-regular",
+      "name": "Áo Len Nam Crestlin Form Regular",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 379000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "beige"
+      ],
+      "stock": {
+        "beige": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-len-nam-crestlin-form-regular98_a91d42e65f94459fa4eba34643e09b65.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-len-nam-crestlin-form-regular98_a91d42e65f94459fa4eba34643e09b65.jpg",
+      "imageVariants": {
+        "beige": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-len-nam-crestlin-form-regular98_a91d42e65f94459fa4eba34643e09b65.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-len-nam-crestlin-form-regular98_a91d42e65f94459fa4eba34643e09b65.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800009,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-len-nam-crestlin-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-quan-short-nam-classic-urban-form-regular",
+      "name": "Quần Short Nam Classic Urban Form Regular",
+      "description": "Dễ phối cùng áo thun, polo hoặc áo khoác để hoàn thiện bộ đồ hàng ngày. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "quan",
+      "audience": "men",
+      "price": 379000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "black",
+        "green"
+      ],
+      "stock": {
+        "black": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "green": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-classic-urban-form-regular__2__52bdec83e41e4aa6b932601ce9b8f389.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-classic-urban-form-regular__2__52bdec83e41e4aa6b932601ce9b8f389.jpg",
+      "imageVariants": {
+        "black": {
+          "front": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-classic-urban-form-regular__2__52bdec83e41e4aa6b932601ce9b8f389.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-classic-urban-form-regular__2__52bdec83e41e4aa6b932601ce9b8f389.jpg"
+        },
+        "green": {
+          "front": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-classic-urban-form-regular__3__377340eda85f4d53a0c6b9adbee20b4a.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-classic-urban-form-regular__3__377340eda85f4d53a0c6b9adbee20b4a.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800010,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/quan-short-nam-classic-urban-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-polo-len-nam-frontier-form-regular",
+      "name": "Áo Polo Len Nam Frontier Form Regular",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 479000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "navy",
+        "green"
+      ],
+      "stock": {
+        "navy": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "green": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-polo-len-nam-frontier-form-regular__6__22e66b84bd8b4738b0bb6600be97edce.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-polo-len-nam-frontier-form-regular__6__22e66b84bd8b4738b0bb6600be97edce.jpg",
+      "imageVariants": {
+        "navy": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-polo-len-nam-frontier-form-regular__6__22e66b84bd8b4738b0bb6600be97edce.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-polo-len-nam-frontier-form-regular__6__22e66b84bd8b4738b0bb6600be97edce.jpg"
+        },
+        "green": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-polo-len-nam-frontier-form-regular__4__9d5b944bb6bd46619a999710167c7fd6.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-polo-len-nam-frontier-form-regular__4__9d5b944bb6bd46619a999710167c7fd6.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800011,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-polo-len-nam-frontier-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-quan-short-nam-heather-form-loose",
+      "name": "Quần Short Nam Heather Form Loose",
+      "description": "Dễ phối cùng áo thun, polo hoặc áo khoác để hoàn thiện bộ đồ hàng ngày. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "quan",
+      "audience": "men",
+      "price": 379000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "gray",
+        "black"
+      ],
+      "stock": {
+        "gray": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "black": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-heather-form-loose__3__2f544adfa4b94eac9ea915b4bfbbd59d.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-heather-form-loose__3__2f544adfa4b94eac9ea915b4bfbbd59d.jpg",
+      "imageVariants": {
+        "gray": {
+          "front": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-heather-form-loose__3__2f544adfa4b94eac9ea915b4bfbbd59d.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-heather-form-loose__3__2f544adfa4b94eac9ea915b4bfbbd59d.jpg"
+        },
+        "black": {
+          "front": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-heather-form-loose__2__dca103131aae4069afa1fe50cf6b7f21.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/quan-short-nam-heather-form-loose__2__dca103131aae4069afa1fe50cf6b7f21.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800012,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/quan-short-nam-heather-form-loose",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-khoac-nam-varsity-athletic-club-form-regular",
+      "name": "Áo Khoác Nam Varsity Athletic Club Form Regular",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "men",
+      "price": 749000,
+      "originalPrice": 0,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "gray"
+      ],
+      "stock": {
+        "gray": {
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/ao-khoac-nam-varsity-athletic-club-form-regular__4__18e983e88a094d6a9c17b95e0e4029c9.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/ao-khoac-nam-varsity-athletic-club-form-regular__4__18e983e88a094d6a9c17b95e0e4029c9.jpg",
+      "imageVariants": {
+        "gray": {
+          "front": "https://cdn.hstatic.net/products/1000360022/ao-khoac-nam-varsity-athletic-club-form-regular__4__18e983e88a094d6a9c17b95e0e4029c9.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/ao-khoac-nam-varsity-athletic-club-form-regular__4__18e983e88a094d6a9c17b95e0e4029c9.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800013,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/ao-khoac-nam-varsity-athletic-club-form-regular",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-quan-jeans-nam-brantley-form-baggy",
+      "name": "Quần Jeans Nam Brantley Form Baggy",
+      "description": "Dễ phối cùng áo thun, polo hoặc áo khoác để hoàn thiện bộ đồ hàng ngày. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "quan",
+      "audience": "men",
+      "price": 599000,
+      "originalPrice": 0,
+      "sizes": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "lightblue"
+      ],
+      "stock": {
+        "lightblue": {
+          "29": 8,
+          "30": 8,
+          "31": 8,
+          "32": 8,
+          "34": 8,
+          "36": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-brantley-form-baggy__2__648a2c5fa2bb4163954968533d325cae.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-brantley-form-baggy__2__648a2c5fa2bb4163954968533d325cae.jpg",
+      "imageVariants": {
+        "lightblue": {
+          "front": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-brantley-form-baggy__2__648a2c5fa2bb4163954968533d325cae.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/quan-jeans-nam-brantley-form-baggy__2__648a2c5fa2bb4163954968533d325cae.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800014,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/quan-jeans-nam-brantley-form-baggy",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-giu-nhiet-nu-ex-warm-lenzing-modal",
+      "name": "Áo giữ nhiệt nữ Ex-Warm Lenzing modal",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ Coolmate. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "women",
+      "price": 299000,
+      "originalPrice": 0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "black",
+        "mocha"
+      ],
+      "stock": {
+        "black": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "mocha": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://mcdn.coolmate.me/uploads/2026/10/27/ao-giu-nhiet-nu-ex-warm-lenzing-modal-den_4.jpg?aio=w-800",
+      "hoverImage": "https://mcdn.coolmate.me/uploads/2026/10/07/ao-giu-nhiet-nu-ex-warm-lenzing-modal-den_3.jpg?aio=w-800",
+      "imageVariants": {
+        "black": {
+          "front": "https://mcdn.coolmate.me/uploads/2026/10/27/ao-giu-nhiet-nu-ex-warm-lenzing-modal-den_4.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/2026/10/07/ao-giu-nhiet-nu-ex-warm-lenzing-modal-den_3.jpg?aio=w-800"
+        },
+        "mocha": {
+          "front": "https://mcdn.coolmate.me/uploads/2026/10/27/ao-giu-nhiet-nu-ex-warm-lenzing-modal-nau_10.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/2026/10/27/ao-giu-nhiet-nu-ex-warm-lenzing-modal-nau_13.jpg?aio=w-800"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": true,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800015,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "Coolmate",
+        "url": "https://www.coolmate.me/product/ao-giu-nhiet-nu-ex-warm-lenzing-modal",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-dai-tay-the-thao-nu-slim-flex",
+      "name": "Áo dài tay thể thao nữ Slim Flex",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ Coolmate. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "women",
+      "price": 249000,
+      "originalPrice": 0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "black",
+        "white",
+        "blue"
+      ],
+      "stock": {
+        "black": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "white": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "blue": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://mcdn.coolmate.me/uploads/October2025/ao-dai-tay-the-thao-nu-slim-flex-21-4-den.jpg?aio=w-800",
+      "hoverImage": "https://mcdn.coolmate.me/uploads/October2025/ao-dai-tay-the-thao-nu-slim-flex-7-den.jpg?aio=w-800",
+      "imageVariants": {
+        "black": {
+          "front": "https://mcdn.coolmate.me/uploads/October2025/ao-dai-tay-the-thao-nu-slim-flex-21-4-den.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/October2025/ao-dai-tay-the-thao-nu-slim-flex-7-den.jpg?aio=w-800"
+        },
+        "white": {
+          "front": "https://mcdn.coolmate.me/uploads/October2025/ao-dai-tay-the-thao-nu-slim-flex-8-trang.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/October2025/ao-dai-tay-the-thao-nu-slim-flex-9-trang.jpg?aio=w-800"
+        },
+        "blue": {
+          "front": "https://mcdn.coolmate.me/uploads/2026/12/19/ao-dai-tay-tt-nu-slim-flex-1-1-xanh-bien.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/2026/12/19/ao-dai-tay-tt-nu-slim-flex-1-1-xanh-bien.jpg?aio=w-800"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": true,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800016,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "Coolmate",
+        "url": "https://www.coolmate.me/product/ao-dai-tay-the-thao-nu-slim-flex",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-thun-nu-chay-bo-core-tee-sieu-nhe",
+      "name": "Áo thun nữ chạy bộ Core Tee",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ Coolmate. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "women",
+      "price": 199000,
+      "originalPrice": 0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "black",
+        "pink",
+        "purple",
+        "gray",
+        "lightblue"
+      ],
+      "stock": {
+        "black": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "pink": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "purple": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "gray": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "lightblue": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-10-den_7.jpg?aio=w-800",
+      "hoverImage": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-30-den_33.jpg?aio=w-800",
+      "imageVariants": {
+        "black": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-10-den_7.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-30-den_33.jpg?aio=w-800"
+        },
+        "pink": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-20-hong-lotus_77.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-25-hong-lotus_12.jpg?aio=w-800"
+        },
+        "purple": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe--45-tim-purple-rose_54.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe--59-tim-purple-rose_94.jpg?aio=w-800"
+        },
+        "gray": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-_97-xam-vaporous-gray_2.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-_-xam-vaporous-gray_27.jpg?aio=w-800"
+        },
+        "lightblue": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-_42-xanh-crystal-blue_17.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/ao-thun-nu-chay-bo-core-tee-sieu-nhe-_42-xanh-crystal-blue_17.jpg?aio=w-800"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": true,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800017,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "Coolmate",
+        "url": "https://www.coolmate.me/product/ao-thun-nu-chay-bo-core-tee-sieu-nhe",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-tshirt-the-thao-nu-coolmate-basic",
+      "name": "Tshirt thể thao nữ Coolmate basic",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ Coolmate. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "women",
+      "price": 179000,
+      "originalPrice": 0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "emerald"
+      ],
+      "stock": {
+        "emerald": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://mcdn.coolmate.me/uploads/2026/04/25/CM24191.jpg?aio=w-800",
+      "hoverImage": "https://mcdn.coolmate.me/uploads/2026/04/25/CM24331.jpg?aio=w-800",
+      "imageVariants": {
+        "emerald": {
+          "front": "https://mcdn.coolmate.me/uploads/2026/04/25/CM24191.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/2026/04/25/CM24331.jpg?aio=w-800"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": true,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800018,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "Coolmate",
+        "url": "https://www.coolmate.me/product/tshirt-the-thao-nu-coolmate-basic",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-ao-singlet-the-thao-nu-co-gian-slim-tee",
+      "name": "Áo Singlet thể thao nữ co giãn Slim Tee",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ Coolmate. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "women",
+      "price": 199000,
+      "originalPrice": 0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "pink",
+        "gray",
+        "black"
+      ],
+      "stock": {
+        "pink": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "gray": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "black": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://mcdn.coolmate.me/uploads/March2025/ao-singlet-the-thao-nu-co-gian-slim-tee-87---cam-hong.jpg?aio=w-800",
+      "hoverImage": "https://mcdn.coolmate.me/uploads/March2025/ao-singlet-the-thao-nu-co-gian-slim-tee-21-cam-hong_72.jpg?aio=w-800",
+      "imageVariants": {
+        "pink": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/ao-singlet-the-thao-nu-co-gian-slim-tee-87---cam-hong.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/ao-singlet-the-thao-nu-co-gian-slim-tee-21-cam-hong_72.jpg?aio=w-800"
+        },
+        "gray": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/ao-singlet-the-thao-nu-co-gian-slim-tee-0-xam_94.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/ao-singlet-the-thao-nu-co-gian-slim-tee-1-xam_49.jpg?aio=w-800"
+        },
+        "black": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/ao-singlet-the-thao-nu-co-gian-slim-tee-51-den_17.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/ao-singlet-the-thao-nu-co-gian-slim-tee-51-den_17.jpg?aio=w-800"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": true,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800019,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "Coolmate",
+        "url": "https://www.coolmate.me/product/ao-singlet-the-thao-nu-co-gian-slim-tee",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-legging-sportwear-high-waist",
+      "name": "Quần leggings Sportswear High-waist",
+      "description": "Dễ phối cùng áo thun, polo hoặc áo khoác để hoàn thiện bộ đồ hàng ngày. Mẫu tham khảo từ Coolmate. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "quan",
+      "audience": "women",
+      "price": 399000,
+      "originalPrice": 0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "black",
+        "navy"
+      ],
+      "stock": {
+        "black": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "navy": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://mcdn.coolmate.me/uploads/2026/04/06/quan-legging-sportwear-high-waist-4-7.jpg?aio=w-800",
+      "hoverImage": "https://mcdn.coolmate.me/uploads/2026/04/06/quan-legging-sportwear-high-waist-4-8.jpg?aio=w-800",
+      "imageVariants": {
+        "black": {
+          "front": "https://mcdn.coolmate.me/uploads/2026/04/06/quan-legging-sportwear-high-waist-4-7.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/2026/04/06/quan-legging-sportwear-high-waist-4-8.jpg?aio=w-800"
+        },
+        "navy": {
+          "front": "https://mcdn.coolmate.me/uploads/2026/04/01/quan-legging-sportwear-highwaist-3-navy.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/2026/04/01/quan-legging-sportwear-highwaist-3-navy.jpg?aio=w-800"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": true,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800020,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "Coolmate",
+        "url": "https://www.coolmate.me/product/legging-sportwear-high-waist",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-quan-short-nu-chay-bo-2-lop-35-inch-core-shorts",
+      "name": "Quần shorts nữ chạy bộ 2 lớp 3.5 inch Core Shorts",
+      "description": "Dễ phối cùng áo thun, polo hoặc áo khoác để hoàn thiện bộ đồ hàng ngày. Mẫu tham khảo từ Coolmate. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "quan",
+      "audience": "women",
+      "price": 249000,
+      "originalPrice": 0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "beige",
+        "black",
+        "navy"
+      ],
+      "stock": {
+        "beige": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "black": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        },
+        "navy": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://mcdn.coolmate.me/uploads/March2025/quan-short-nu-chay-bo-2-lop-3.5-inch-core-shorts--be-xam-9-1.jpg?aio=w-800",
+      "hoverImage": "https://mcdn.coolmate.me/uploads/March2025/quan-short-nu-chay-bo-2-lop-3.5-inch-core-shorts--be-xam-10-1.jpg?aio=w-800",
+      "imageVariants": {
+        "beige": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/quan-short-nu-chay-bo-2-lop-3.5-inch-core-shorts--be-xam-9-1.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/quan-short-nu-chay-bo-2-lop-3.5-inch-core-shorts--be-xam-10-1.jpg?aio=w-800"
+        },
+        "black": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/quan-short-nu-chay-bo-2-lop-3.5-inch-core-shorts--den-3-1.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/quan-short-nu-chay-bo-2-lop-3.5-inch-core-shorts--den-4-1.jpg?aio=w-800"
+        },
+        "navy": {
+          "front": "https://mcdn.coolmate.me/uploads/March2025/quan-short-nu-chay-bo-2-lop-3.5-inch-core-shorts--navy-3-1.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/March2025/quan-short-nu-chay-bo-2-lop-3.5-inch-core-shorts--navy-3-1.jpg?aio=w-800"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": true,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800021,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "Coolmate",
+        "url": "https://www.coolmate.me/product/quan-short-nu-chay-bo-2-lop-35-inch-core-shorts",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-quan-jean-nam-stration-form-straight",
+      "name": "Quần Jean Nam Stration Form Straight",
+      "description": "Dễ phối cùng áo thun, polo hoặc áo khoác để hoàn thiện bộ đồ hàng ngày. Mẫu tham khảo từ ICONDENIM. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "quan",
+      "audience": "men",
+      "price": 599000,
+      "originalPrice": 0,
+      "sizes": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "indigo"
+      ],
+      "stock": {
+        "indigo": {
+          "29": 8,
+          "30": 8,
+          "31": 8,
+          "32": 8,
+          "34": 8,
+          "36": 8
+        }
+      },
+      "image": "https://cdn.hstatic.net/products/1000360022/quan-jean-nam-stration-form-straight__2__38dd5a96b228450398df80e2fc0c2fae.jpg",
+      "hoverImage": "https://cdn.hstatic.net/products/1000360022/quan-jean-nam-stration-form-straight__2__38dd5a96b228450398df80e2fc0c2fae.jpg",
+      "imageVariants": {
+        "indigo": {
+          "front": "https://cdn.hstatic.net/products/1000360022/quan-jean-nam-stration-form-straight__2__38dd5a96b228450398df80e2fc0c2fae.jpg",
+          "back": "https://cdn.hstatic.net/products/1000360022/quan-jean-nam-stration-form-straight__2__38dd5a96b228450398df80e2fc0c2fae.jpg"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": false,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800022,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "ICONDENIM",
+        "url": "https://icondenim.com/products/quan-jean-nam-stration-form-straight",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    },
+    {
+      "id": "new26-set-the-thao-nu-winbreaker-nau",
+      "name": "Set thể thao nữ Winbreaker - Nâu",
+      "description": "Gợi ý phối cùng jeans, quần suông hoặc quần thể thao tùy phong cách của bạn. Mẫu tham khảo từ Coolmate. Giá và tồn kho trên website là dữ liệu chạy thử; thông số chất liệu và bảng size xem tại nguồn sản phẩm.",
+      "category": "ao",
+      "audience": "women",
+      "price": 779000,
+      "originalPrice": 0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "mocha"
+      ],
+      "stock": {
+        "mocha": {
+          "XS": 8,
+          "S": 8,
+          "M": 8,
+          "L": 8,
+          "XL": 8
+        }
+      },
+      "image": "https://mcdn.coolmate.me/uploads/2026/12/12/set-the-thao-nu-winbreaker-nau_40.jpg?aio=w-800",
+      "hoverImage": "https://mcdn.coolmate.me/uploads/2026/12/12/ao-khoac-nu-track-jacket-windbreaker-khoa-keo-nau_5.JPG?aio=w-800",
+      "imageVariants": {
+        "mocha": {
+          "front": "https://mcdn.coolmate.me/uploads/2026/12/12/set-the-thao-nu-winbreaker-nau_40.jpg?aio=w-800",
+          "back": "https://mcdn.coolmate.me/uploads/2026/12/12/ao-khoac-nu-track-jacket-windbreaker-khoa-keo-nau_5.JPG?aio=w-800"
+        }
+      },
+      "active": true,
+      "isNew": true,
+      "bestSeller": false,
+      "sport": true,
+      "photo": true,
+      "type": "tee",
+      "badge": "NEW",
+      "createdAt": 1798012800023,
+      "rating": "0",
+      "reviews": 0,
+      "source": {
+        "brand": "Coolmate",
+        "url": "https://www.coolmate.me/product/set-the-thao-nu-winbreaker-nau",
+        "retrievedAt": "2026-12-23",
+        "demo": true
+      }
+    }
+  ]
+}

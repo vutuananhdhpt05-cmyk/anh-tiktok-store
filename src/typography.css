@@ -1,0 +1,64 @@
+/* Shared, locally hosted Vietnamese typography across store, account and admin. */
+:root{--font-ui:'Be Vietnam Pro',Arial,sans-serif;font-family:var(--font-ui);font-synthesis:none}
+body,button,input,textarea,select,optgroup,option,table,dialog{font-family:var(--font-ui)}
+button,input,select,textarea{line-height:1.5}
+body{line-height:1.6}
+h1,h2,h3,h4,p,label,button,a,span,strong,em{font-kerning:normal}
+h1,h2,h3{line-height:1.35}
+input,textarea{font-size:16px}
+p,li,.field,.small-note,.form-error,.error{line-height:1.75}
+.campaign-copy h1,.campaign-copy h2{font-family:var(--font-ui);font-size:clamp(44px,5.3vw,80px);line-height:1.28;letter-spacing:-.025em;font-weight:500}
+.campaign-copy em,.studio-manifesto em,.member-banner h2 em,.account-editorial h2 em{font-family:var(--font-ui);font-weight:400;font-style:italic;letter-spacing:-.015em;font-size:1em;line-height:inherit}
+.photo-stamp{font-family:var(--font-ui);letter-spacing:-.03em}
+.section-heading h2,.inspiration h2,.flash-heading h2,.products-section h2,.member-banner h2,.studio-manifesto p{letter-spacing:-.02em;line-height:1.4}
+.studio-account .auth-heading h1,.account-editorial h2{letter-spacing:-.02em;line-height:1.4}
+.studio-signoff{letter-spacing:-.035em;line-height:1.4}
+.brand,.account-wordmark{letter-spacing:0;line-height:1.4}
+.brand-sub{letter-spacing:1.2px;line-height:1.5}
+.studio-kicker,.campaign-copy>span,.section-heading .studio-kicker,.products-section .section-heading .eyebrow{font-size:11px;letter-spacing:1px;line-height:1.8}
+.hero-footnote{font-size:9px;letter-spacing:.3px;line-height:1.7;align-items:start}
+.hero-footnote>span{min-width:0;white-space:normal}
+.photo-note{font-size:10px;letter-spacing:.6px;line-height:1.6}
+.desktop-nav button,.desktop-nav .nav-sale{font-size:12px;letter-spacing:0;line-height:1.5}
+.campaign-marquee-group,.campaign-bar>button{font-size:11px;letter-spacing:0;line-height:1.6}
+.product-info h3{font-size:14px;letter-spacing:0;line-height:1.7;min-height:48px}
+.product-info h3 button{font:inherit;line-height:inherit}
+.product-pricing strong{font-size:15px;line-height:1.6;font-weight:600}
+.product-pricing del,.price-discount,.product-swatches>span{font-size:11px;line-height:1.6}
+.product-pricing,.summary-line,.stats-grid strong{font-variant-numeric:tabular-nums}
+.inspiration-list strong{letter-spacing:-.01em;line-height:1.4}
+.inspiration-list>button>div>span{font-size:12px;line-height:1.75;letter-spacing:0}
+.arrival-tabs>button,.category-tabs button{font-size:12px;letter-spacing:0;line-height:1.6}
+.audience-bar button,.filter-toggle,.sort-label select{font-size:13px;line-height:1.6}
+.member-banner .button,.campaign-copy .button,.flash-heading>.button,.rail-footer .text-button,.studio-manifesto .text-button{font-size:12px;letter-spacing:0;line-height:1.6}
+.footer-main h3{font-size:13px;letter-spacing:0}
+.footer-main>div>button,.footer-contact>a,.footer-contact p,.footer-brand>p,.admin-footer-link{font-size:12px;line-height:1.8}
+.footer-bottom,.demo-note,.rail-footer,.flash-section>.rail-footer{font-size:11px;line-height:1.7;letter-spacing:0}
+.studio-account .field,.studio-account .account-tabs button,.studio-account .button,.studio-account .back-store{font-size:14px;line-height:1.65}
+.studio-account .auth-heading p,.studio-account .account-switch,.account-editorial p{font-size:14px;line-height:1.8}
+.studio-account input,.studio-account textarea,.studio-account select{font-family:var(--font-ui);font-size:16px;line-height:1.6}
+.account-editorial>div>span{font-size:11px;letter-spacing:.7px;line-height:1.8}
+.studio-account .auth-footer{font-size:11px;line-height:1.7}
+.order-history-card,.order-history-card ul{font-size:14px;line-height:1.75}
+.order-history-card time,.order-status{font-size:12px;line-height:1.6}
+.shop-chat,.chat-form input{font-family:var(--font-ui)}
+.chat-message{font-size:14px;line-height:1.75}
+.chat-header h2{line-height:1.45;letter-spacing:0}
+@media(min-width:701px) and (max-width:1100px){.desktop-nav{gap:12px}.desktop-nav button,.desktop-nav .nav-sale{font-size:11px}.campaign-copy h1,.campaign-copy h2{font-size:clamp(39px,5.1vw,58px)}.campaign-copy>span{font-size:10px}.inspiration-list>button>div>span{font-size:11px}.inspiration-list>button{gap:10px}.hero-footnote{font-size:8px}}
+@media(max-width:700px){
+  .campaign-copy h1,.campaign-copy h2{font-size:clamp(37px,10.5vw,58px);line-height:1.3;letter-spacing:-.025em}
+  .campaign-copy{padding-bottom:94px}.campaign-copy p{font-size:14px;line-height:1.8}
+  .studio-kicker,.section-heading .studio-kicker,.campaign-copy>span,.products-section .section-heading .eyebrow{font-size:10px;letter-spacing:.6px;line-height:1.8}
+  .hero-footnote{font-size:8px;letter-spacing:.2px;gap:12px;bottom:20px}.hero-footnote>span:first-child{max-width:56%}
+  .slide-controls{bottom:362px}.photo-note{font-size:9px}
+  .campaign-marquee-group,.campaign-bar>button{font-size:10px}
+  .product-info h3{font-size:13px;line-height:1.7;min-height:44px}.product-pricing strong{font-size:14px}.product-pricing del,.price-discount,.product-swatches>span{font-size:10px}
+  .arrival-tabs>button,.category-tabs button{font-size:11px}.audience-bar button{font-size:12px;padding:10px 11px}
+  .products-section h2{font-size:26px;line-height:1.4}.product-total{font-size:11px}
+  .filter-toggle,.sort-label select{font-size:12px}.flash-heading h2{font-size:26px}.flash-heading>.button{font-size:11px;padding:10px 13px}.flash-heading{gap:12px}
+  .inspiration-list>button>div>span{font-size:12px}.studio-manifesto p{font-size:24px;line-height:1.5}.studio-manifesto .text-button{font-size:12px}
+  .member-banner h2{font-size:26px;line-height:1.5}.member-banner .button{font-size:12px}.member-banner p{font-size:13px}
+  .benefits strong{font-size:12px;line-height:1.6}.benefits small{font-size:10px;line-height:1.7}
+  .footer-main>div>button,.footer-contact>a,.footer-contact p,.footer-brand>p,.admin-footer-link{font-size:11px}.footer-main h3{font-size:12px}.footer-bottom,.demo-note,.rail-footer,.flash-section>.rail-footer{font-size:10px}
+  .studio-account .auth-heading h1{font-size:25px;line-height:1.5}.account-editorial h2{font-size:31px;line-height:1.5}.account-editorial>div>span{font-size:10px}
+}
